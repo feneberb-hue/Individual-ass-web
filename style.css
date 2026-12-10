@@ -425,7 +425,7 @@
 
  #culture {
      background:
-         linear-gradient(rgba(253, 251, 247, 0.52), rgba(253, 251, 247, 0.62)),
+         linear-gradient(rgba(253, 251, 247, 0.15), rgba(253, 251, 247, 0.25)),
          url("image/history-photo.png") center / cover no-repeat;
  }
 
@@ -1300,100 +1300,100 @@
          display: block;
          font-size: 0.65rem;
      }
- }
 
- #hero {
-     min-height: calc(100svh - 68px);
-     padding: 3.5rem 1rem;
- }
 
- .hero-title {
-     font-size: 2rem;
-     line-height: 1.18;
- }
 
- .hero-description {
-     font-size: 0.95rem;
- }
+     #hero {
+         min-height: calc(100svh - 68px);
+         padding: 3.5rem 1rem;
+     }
 
- .hero-buttons {
-     gap: 0.75rem;
- }
+     .hero-title {
+         font-size: 2rem;
+         line-height: 1.18;
+     }
 
- .section-title {
-     font-size: 1.65rem;
- }
+     .hero-description {
+         font-size: 0.95rem;
+     }
 
- .timeline-item {
-     padding-left: 58px;
-     padding-right: 0;
- }
+     .hero-buttons {
+         gap: 0.75rem;
+     }
 
- .timeline-content {
-     padding: 1.25rem;
- }
+     .section-title {
+         font-size: 1.65rem;
+     }
 
- .timeline-content h3 {
-     font-size: 1.05rem;
- }
+     .timeline-item {
+         padding-left: 58px;
+         padding-right: 0;
+     }
 
- .timeline::after {
-     left: 22px;
- }
+     .timeline-content {
+         padding: 1.25rem;
+     }
 
- .timeline-item::after {
-     left: 12px;
- }
+     .timeline-content h3 {
+         font-size: 1.05rem;
+     }
 
- .intro-img {
-     height: 250px;
- }
+     .timeline::after {
+         left: 22px;
+     }
 
- .intro-card-overlay {
-     position: relative;
-     right: auto;
-     bottom: auto;
-     max-width: none;
-     margin: -18px 12px 0;
- }
+     .timeline-item::after {
+         left: 12px;
+     }
 
- .fact-item p {
-     font-size: 1rem;
- }
+     .intro-img {
+         height: 250px;
+     }
 
- .attraction-content {
-     padding: 1.25rem;
- }
+     .intro-card-overlay {
+         position: relative;
+         right: auto;
+         bottom: auto;
+         max-width: none;
+         margin: -18px 12px 0;
+     }
 
- .food-item {
-     align-items: flex-start;
-     flex-direction: column;
- }
+     .fact-item p {
+         font-size: 1rem;
+     }
 
- .food-item img,
- .food-item-icon {
-     width: 100%;
-     height: 190px;
-     border-radius: var(--radius-sm);
- }
+     .attraction-content {
+         padding: 1.25rem;
+     }
 
- .coffee-ceremony-banner h3 {
-     font-size: 1.45rem;
- }
+     .food-item {
+         align-items: flex-start;
+         flex-direction: column;
+     }
 
- .gallery-item {
-     height: 210px;
- }
+     .food-item img,
+     .food-item-icon {
+         width: 100%;
+         height: 190px;
+         border-radius: var(--radius-sm);
+     }
 
- .footer-links {
-     grid-template-columns: 1fr;
- }
+     .coffee-ceremony-banner h3 {
+         font-size: 1.45rem;
+     }
 
- .contact-info div {
-     align-items: flex-start;
- }
+     .gallery-item {
+         height: 210px;
+     }
 
- .map-frame iframe {
-     height: 240px;
- }
- }
+     .footer-links {
+         grid-template-columns: 1fr;
+     }
+
+     .contact-info div {
+         align-items: flex-start;
+     }
+
+     .map-frame iframe {
+         height: 240px;
+     }
