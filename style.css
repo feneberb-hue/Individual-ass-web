@@ -183,27 +183,45 @@
  }
 
  .logo-icon {
-     width: 42px;
-     height: 42px;
-     background: linear-gradient(135deg, var(--forest-green), var(--primary-gold));
+     width: 44px;
+     height: 44px;
+     flex: 0 0 44px;
+     background: var(--forest-green);
      color: white;
-     border-radius: 50%;
+     border-radius: 12px;
      display: flex;
      align-items: center;
      justify-content: center;
-     font-size: 1.2rem;
-     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+     font-size: 1.15rem;
+     box-shadow: 0 6px 14px rgba(45, 90, 39, 0.18);
+ }
+
+ .logo-copy {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     line-height: 1;
  }
 
  .logo-text {
-     font-size: 1.4rem;
+     font-family: var(--font-heading);
+     font-size: 1.35rem;
      font-weight: 700;
      color: var(--deep-earth);
-     letter-spacing: -0.5px;
+     letter-spacing: -0.25px;
  }
 
  .logo-text span {
      color: var(--forest-green);
+ }
+
+ .logo-subtext {
+     margin-top: 0.38rem;
+     color: #7a756e;
+     font-size: 0.68rem;
+     font-weight: 700;
+     letter-spacing: 0.18em;
+     text-transform: uppercase;
  }
 
  .nav-links {
@@ -978,6 +996,30 @@
 
 
  @media (max-width: 768px) {
+     .navbar {
+         height: 72px;
+     }
+
+     .logo {
+         gap: 0.6rem;
+     }
+
+     .logo-icon {
+         width: 40px;
+         height: 40px;
+         flex-basis: 40px;
+         border-radius: 10px;
+     }
+
+     .logo-text {
+         font-size: 1.15rem;
+     }
+
+     .logo-subtext {
+         font-size: 0.58rem;
+         letter-spacing: 0.14em;
+     }
+
      .menu-toggle {
          display: block;
      }
