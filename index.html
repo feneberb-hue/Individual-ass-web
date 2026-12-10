@@ -80,7 +80,7 @@
             <div class="container">
                 <div class="intro-grid">
                     <div class="intro-image-wrapper">
-                        <img src="image/town1.jpg" alt="intro">
+                        <img src="image/town1.jpg" alt="A view of Bale Robe" class="intro-img">
 
                         <div class="intro-card-overlay">
                             <div class="number">2,492 m</div>
@@ -326,6 +326,7 @@
                                 <span><i class="fa-solid fa-store"></i> ~100Km form Robe</span>
                             </div>
                         </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -469,12 +470,14 @@
                         </div>
                     </div>
                     <div class="gallery-item" onclick="openLightbox('image/system.jpg')">
-                        <img src="image/system.jpg" alt="Wabe Gorge">
+                        <img src="image/system.jpg" alt="Gada system">
                         <div class="gallery-overlay">
                             <div class="gallery-category">System</div>
                             <div class="gallery-title">Gada System</div>
                         </div>
                     </div>
+                </div>
+            </div>
         </section>
     </main>
 
@@ -541,6 +544,51 @@
     </footer>
 
 
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        const menuOverlay = document.getElementById('menuOverlay');
+
+        function setMenu(open) {
+            navLinks.classList.toggle('active', open);
+            menuOverlay.classList.toggle('active', open);
+            menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            document.body.classList.toggle('menu-open', open);
+            const icon = menuToggle.querySelector('i');
+            icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+        }
+
+        menuToggle.addEventListener('click', () => {
+            setMenu(!navLinks.classList.contains('active'));
+        });
+        menuOverlay.addEventListener('click', () => setMenu(false));
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => setMenu(false));
+        });
+
+        function openLightbox(src) {
+            const lightbox = document.getElementById('lightbox');
+            document.getElementById('lightboxImg').src = src;
+            lightbox.classList.add('active');
+            document.body.classList.add('lightbox-open');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.classList.remove('lightbox-open');
+        }
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') {
+                setMenu(false);
+                closeLightbox();
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) setMenu(false);
+        });
+    </script>
 
 </body>
 
