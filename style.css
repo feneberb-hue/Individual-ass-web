@@ -425,8 +425,14 @@
 
  #culture {
      background:
-         linear-gradient(rgba(253, 251, 247, 0.15), rgba(253, 251, 247, 0.25)),
-         url("image/history-photo.png") center / cover no-repeat;
+         linear-gradient(rgba(253, 251, 247, 0.13), rgba(253, 251, 247, 0.28)),
+         url("image/history-photo3.jpg") center / cover no-repeat;
+ }
+
+ #culture .section-subtitle {
+     color: #0a0a0a;
+     font-weight: 600;
+     text-shadow: 0 0 6px #ffffff;
  }
 
  #history .section-header {
